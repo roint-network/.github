@@ -1,0 +1,32 @@
+name: Bug report
+description: Something is broken or behaves incorrectly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Security vulnerability? Do not file it here. See SECURITY.md."
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: Repository and area, e.g. roint-firmware / Wi-Fi setup.
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include versions, browser, board (ESP32 / ESP32-S3), and network (Agung) where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      render: shell

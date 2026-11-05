@@ -1,0 +1,3 @@
+# Shows a "Sponsor" button on every roint-network repository.
+# Donations: one EVM address on Polygon, Base, or Ethereum (see the page for details and safety notes).
+custom: ["https://roint.network/support"]
