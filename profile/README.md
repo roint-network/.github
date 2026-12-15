@@ -62,15 +62,15 @@ Peaq's own validators run the chain that holds the proofs and your node's on-cha
 |---|---|
 | [roint-firmware](https://github.com/roint-network/roint-firmware) | ROInt Node firmware for ESP32 / ESP32-S3: device key, hardware verification, signed uploads, offline buffer, setup hotspot, sample sessions |
 | [docs](https://github.com/roint-network/docs) | The project handbook: architecture, identity, data pipeline, on-chain layer, roadmap (CC BY 4.0) |
-| roint-user-dashboard | The website and network server: join flow, explorer, rewards, AI, APIs (Next.js, MongoDB). *Opening soon* |
-| roint-sdk | TypeScript SDK: network API client, node signature verification, reward-root verification and claims. *Opening soon* |
-| roint-sdk-python | Python SDK: API client, proof and dataset verification, pandas. *Opening soon* |
-| roint-network-core | The ROInt Open API spec (OpenAPI 3.1). Until it opens, the spec is at [roint.network/developers/reference](https://roint.network/developers/reference) |
-| roint-contracts | Solidity, deployed on Agung: NodeRegistry, tROINT (ROIntToken), RewardDistributor. *Opening soon*; addresses are on [roint.network/testnet](https://roint.network/testnet) |
+| [roint-user-dashboard](https://github.com/roint-network/roint-user-dashboard) | The website and network server: join flow, explorer, rewards, AI, the Open API (Next.js, MongoDB) |
+| [roint-sdk](https://github.com/roint-network/roint-sdk) | TypeScript SDK: network API client, node signature verification, reward-root verification and claims |
+| [roint-sdk-python](https://github.com/roint-network/roint-sdk-python) | Python SDK: API client, proof and dataset verification, pandas |
+| [roint-network-core](https://github.com/roint-network/roint-network-core) | The ROInt Open API spec (OpenAPI 3.1); reference with live requests at [roint.network/developers/reference](https://roint.network/developers/reference) |
+| [roint-contracts](https://github.com/roint-network/roint-contracts) | Solidity, deployed on Agung: NodeRegistry, tROINT (ROIntToken), RewardDistributor; addresses are on [roint.network/testnet](https://roint.network/testnet) |
 | hardware-design-files | Node hardware designs. *Coming later* |
 
-Code is Apache-2.0; documentation and open datasets are CC BY 4.0. The other repositories open
-one by one as they are ready.
+Code is Apache-2.0; documentation and open datasets are CC BY 4.0. Each repository has a
+`CHANGELOG.md`, and its releases are on GitHub.
 
 ## Contribute
 
