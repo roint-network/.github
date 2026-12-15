@@ -86,23 +86,16 @@ Questions, research collaborations, press, or partnerships: **[hello@roint.netwo
 
 ## Support the project
 
-ROInt is open source and community-funded: no investors, no token sale, no paywall. Donations pay
-for hosting and backups, the free public API and open datasets, and sensor kits for new contributors.
+ROInt is open source and run by its community: no investors, no token sale, no paywall.
 
-| | |
-|---|---|
-| **Address (EVM)** | `0x27e3542a97D560470d1e9D9c7152E5674cFBE02F` |
-| **Networks** | Polygon or Base (fees of a few cents), Ethereum for larger gifts |
-| **Tokens** | USDC, USDT, ETH, POL |
+**Donations are coming soon.** We're setting up a transparent way to accept support; until then we
+don't take donations online and there is no official donation address. Anyone asking you to send
+money or crypto to ROInt isn't us.
 
-Every donation is public: see the address on [Polygonscan](https://polygonscan.com/address/0x27e3542a97D560470d1e9D9c7152E5674cFBE02F),
-[Basescan](https://basescan.org/address/0x27e3542a97D560470d1e9D9c7152E5674cFBE02F), and
-[Etherscan](https://etherscan.io/address/0x27e3542a97D560470d1e9D9c7152E5674cFBE02F). A QR code and
-details are at **[roint.network/support](https://roint.network/support)**.
-
-A donation is a gift: it buys no tokens, rewards, or share of the project (tROINT is a test token
-and is not for sale). ROInt never asks for money, seed phrases, or keys in direct messages; the only
-official address is the one above and on roint.network.
+To sponsor sensor kits or partner with us on research, write to
+**[hello@roint.network](mailto:hello@roint.network)**. You can also help today: run a node, label
+smells, contribute code or docs, or star the repositories. See
+**[roint.network/support](https://roint.network/support)**.
 
 <sub>ROInt (Real-time Olfactory Intelligence Network) runs on the Peaq Agung testnet. tROINT are test rewards with no
 monetary value. Sensor values are raw and uncalibrated; ROInt is not a safety instrument.</sub>
