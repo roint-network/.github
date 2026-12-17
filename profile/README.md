@@ -67,7 +67,8 @@ Peaq's own validators run the chain that holds the proofs and your node's on-cha
 | [roint-sdk-python](https://github.com/roint-network/roint-sdk-python) | Python SDK ([`pip install roint`](https://pypi.org/project/roint/)): API client, proof and dataset verification, pandas |
 | [roint-network-core](https://github.com/roint-network/roint-network-core) | The ROInt Open API spec (OpenAPI 3.1); reference with live requests at [roint.network/developers/reference](https://roint.network/developers/reference) |
 | [roint-contracts](https://github.com/roint-network/roint-contracts) | Solidity, deployed on Agung: NodeRegistry, tROINT (ROIntToken), RewardDistributor; addresses are on [roint.network/testnet](https://roint.network/testnet) |
-| hardware-design-files | Node hardware designs. *Coming later* |
+| [hardware-design-files](https://github.com/roint-network/hardware-design-files) | Open hardware for the ROInt Node: breadboard wiring, pin map and parts list; a KiCad PCB is planned (MIT) |
+| [roint-network-node](https://github.com/roint-network/roint-network-node) | Reserved for network-side software, starting with an independent verifier; no code yet |
 
 Code is Apache-2.0; documentation and open datasets are CC BY 4.0. Each repository has a
 `CHANGELOG.md`, and its releases are on GitHub.
